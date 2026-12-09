@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "network": "localnet",
+  "measuredAt": "2026-12-03T03:27:28Z",
+  "chainId": 61127,
+  "deploy": {
+    "leaderTimeunitsAllocation": "0",
+    "validatorTimeunitsAllocation": "0",
+    "executionBudgetPerRound": "0",
+    "totalMessageFees": "0",
+    "rotationsPerRound": "0"
+  },
+  "methods": {
+    "register_review": {
+      "leaderTimeunitsAllocation": "0",
+      "validatorTimeunitsAllocation": "0",
+      "executionBudgetPerRound": "0",
+      "totalMessageFees": "0",
+      "rotationsPerRound": "0"
+    },
+    "review_estimate": {
+      "leaderTimeunitsAllocation": "0",
+      "validatorTimeunitsAllocation": "0",
+      "executionBudgetPerRound": "0",
+      "totalMessageFees": "0",
+      "rotationsPerRound": "0"
+    }
+  }
+}
